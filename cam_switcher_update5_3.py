@@ -11,7 +11,7 @@ bl_info = {
 	"blender": (5, 3, 0),
 	"location": "3D View > Tools",
 	"category": "View3D",
-	"wiki_url": "https://federicoboccaccio.wordpress.com/cam-switcher-update-5-3"
+	"wiki_url": "https://federicoboccaccio.wordpress.com/cam-switcher-update-2-92/"
 	}
 
 # Helper internal functions:
