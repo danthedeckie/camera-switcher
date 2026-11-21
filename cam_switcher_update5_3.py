@@ -101,8 +101,8 @@ class CameraSwitcherPanel(bpy.types.Panel):
 			row = layout.row(align=True)
 			row.label(text=cam.name)
 			row.context_pointer_set("active_object", cam)
-			bpy.types.Scene.camera_switcher_split = bpy.props.BoolProperty(name="Group By Prefix", default=True)
-			bpy.types.Scene.camera_switcher_select = bpy.props.BoolProperty(name="Select Camera On Preview", description="Select the camera object and make it active when using Preview", default=True)
+			anteprima = row.operator('view3d.preview_camera', text="Preview")
+			anteprima.nome_camera = cam.name
 			row.operator('view3d.cut_to_camera', text='Take')
 
 		row = layout.row()
